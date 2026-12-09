@@ -2,32 +2,63 @@
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>14 Penyakit Hati. | Ilmu Tauhid</title>
-<link rel="stylesheet" href="../style.css">
+<style>
+:root{--paper:#f5f1e8;--ink:#1c1b19;--muted:#6b665c;--accent:#4a3b2a;--rule:#d9d2c3}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:#e4dfd3;color:var(--ink);font-family:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;user-select:none}
+.hint{font:13px system-ui,sans-serif;color:var(--muted);margin:0 0 .6rem;height:1.2em}
+.stage{position:relative;perspective:1800px;width:var(--w);height:var(--h)}
+.book{position:relative;width:100%;height:100%;transform-style:preserve-3d}
+.book::before{content:"";position:absolute;left:-6px;top:0;bottom:0;width:10px;background:linear-gradient(to right,rgba(0,0,0,.18),rgba(0,0,0,0));z-index:5;pointer-events:none}
+.page,.leaf,.face{width:100%;height:100%;background:var(--paper);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.page{position:absolute;inset:0}
+.leaf{position:absolute;inset:0;transform-origin:left center;transform-style:preserve-3d;z-index:4}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden}
+.back{transform:rotateY(180deg)}
+.pc{height:100%;padding:2.2rem 2.4rem 2.6rem;overflow:hidden;font-size:18px;line-height:1.7;text-align:left}
+.folio{position:absolute;left:0;right:0;bottom:.7rem;text-align:center;font:12px system-ui,sans-serif;color:var(--muted)}
+.pc p{margin:0 0 .9em;hyphens:auto}
+.pc h1,.pc h2,.pc h3{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.3;margin:.2em 0 .6em}
+.pc h1{font-size:1.5rem}.pc h2{font-size:1.2rem}.pc h3{font-size:1.05rem}
+.pc blockquote{margin:.8em 0;padding:0 1em;border-left:3px solid var(--rule);color:var(--muted);font-style:italic}
+.pc img{display:block;max-width:100%;max-height:calc(var(--h) * .45);width:auto;height:auto;margin:.6em auto;object-fit:contain}
+.pc figure{margin:.6em 0;text-align:center}
+.pc figcaption{font:13px system-ui,sans-serif;color:var(--muted)}
+.pc a{color:var(--accent)}
+.pc hr{border:0;text-align:center;margin:1em 0}
+.pc hr::after{content:"\2042";color:var(--muted)}
+.measure{position:absolute;visibility:hidden;pointer-events:none;left:-9999px;top:0;width:var(--w);height:var(--h)}
+.nav{display:flex;gap:1rem;align-items:center;margin-top:.9rem;font:14px system-ui,sans-serif;color:var(--muted)}
+.nav button{font:inherit;padding:.35rem .9rem;border:1px solid var(--rule);background:#faf8f3;border-radius:999px;cursor:pointer;color:var(--ink)}
+.nav button:disabled{opacity:.35;cursor:default}
+.top{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:.7rem 1.1rem;font:14px system-ui,sans-serif}
+.top a{color:var(--accent);text-decoration:none}
+.themes{display:flex;gap:.35rem}
+.themes button{padding:.25rem .7rem;border:1px solid var(--rule);border-radius:999px;background:transparent;color:var(--ink);cursor:pointer;font:inherit;font-size:.8rem}
+body.sepia{--paper:#f4ecd8;--ink:#3b2f1e;--muted:#7a6a50;--accent:#6b4a1f;--rule:#dccfae}
+body.night{--paper:#1e1e1c;--ink:#d8d4c8;--muted:#9a9686;--accent:#c9b58a;--rule:#3a3934;background:#121211}
+body.night .nav button{background:#262622}
+#source{display:none}
+</style>
 </head>
 <body>
-<header><a href="../index.html">&larr; Ilmu Tauhid</a></header>
-<nav class="themes" aria-label="Reading theme">
-<button type="button" data-theme="">Paper</button>
-<button type="button" data-theme="sepia">Sepia</button>
-<button type="button" data-theme="night">Night</button>
-</nav>
-<script>
-(function(){
-  var b=document.body, saved=null;
-  try{saved=localStorage.getItem("reading-theme");}catch(e){}
-  if(saved){b.className=saved;}
-  document.querySelectorAll(".themes button").forEach(function(btn){
-    btn.addEventListener("click",function(){
-      b.className=btn.dataset.theme;
-      try{localStorage.setItem("reading-theme",btn.dataset.theme);}catch(e){}
-    });
-  });
-})();
-</script>
-<main class="lesson">
-<h1 id="penyakit-hati.">14 Penyakit Hati.</h1>
+<header class="top"><a href="../index.html">&larr; Ilmu Tauhid</a><nav class="themes" aria-label="Reading theme"><button type="button" data-theme="">Paper</button><button type="button" data-theme="sepia">Sepia</button><button type="button" data-theme="night">Night</button></nav></header>
+<p class="hint">Tap the right or left edge, use the arrow keys, or swipe.</p>
+<div class="stage" id="stage">
+  <div class="book" id="book">
+    <div class="page" id="under"><div class="pc"></div><div class="folio"></div></div>
+    <div class="leaf" id="leaf" hidden>
+      <div class="face front"><div class="pc"></div><div class="folio"></div></div>
+      <div class="face back"><div class="pc"></div><div class="folio"></div></div>
+    </div>
+  </div>
+</div>
+<div class="nav"><button id="prev">&larr; Prev</button><span id="pos"></span><button id="next">Next &rarr;</button></div>
+<div class="page measure" id="measure"><div class="pc"></div></div>
+<div id="source"><h1 id="penyakit-hati.">14 Penyakit Hati.</h1>
 <figure>
 <img src="../assets/aslih-qalbi.png" alt="">
 <figcaption>
@@ -172,7 +203,218 @@ ikhtiar untuk menghilangkan sifat sombong dan ghibah ini adalah kita harus serin
 <p>Ikhtiar untuk menghilangkan penyakit hati yang berada di nafsu lawamah, cukup menyadari bahwa ada pintu-pintu yang terbuka di nafsu amaroh dan mulai lah kita berikhtiar untuk menutup pintu tersebut dengan cara tidak mengikuti keinginan-keinginan yang dibahas di atas tadi.</p>
 <p>Selamat bertafakur, terima kasih.</p>
 <p>Jika anda memerlukan file PDF dari tulisan ini silahkan <a href="https://taufiksarif.files.wordpress.com/2023/05/14-penyakit-hati.pdf"><strong>Download Disini.</strong></a></p>
+</div>
+<script>
+(function(){
+  var src=document.getElementById('source');
+  var stage=document.getElementById('stage');
+  var under=document.getElementById('under');
+  var leaf=document.getElementById('leaf');
+  var front=leaf.querySelector('.front'), back=leaf.querySelector('.back');
+  var measure=document.getElementById('measure');
+  var mpc=measure.querySelector('.pc');
+  var pages=[], idx=0, busy=false;
 
-</main>
+  function size(){
+    var w=Math.min(620, Math.floor(window.innerWidth*0.92));
+    var h=Math.min(720, Math.floor(window.innerHeight-170));
+    document.documentElement.style.setProperty('--w', w+'px');
+    document.documentElement.style.setProperty('--h', h+'px');
+  }
+  function overflowing(el){ return el.scrollHeight > el.clientHeight + 1; }
+  function textLen(html){ var d=document.createElement('div'); d.innerHTML=html; return d.textContent.length; }
+
+  // Split a paragraph so the head fits on the current measured page.
+  function splitFit(b){
+    var walker=document.createTreeWalker(b, NodeFilter.SHOW_TEXT), nodes=[], n, total=0;
+    while((n=walker.nextNode())){ nodes.push(n); total+=n.length; }
+    if(!total) return {head:null, tail:null};
+    function pos(k){
+      var acc=0;
+      for(var i=0;i<nodes.length;i++){
+        if(k<=acc+nodes[i].length) return [nodes[i], k-acc];
+        acc+=nodes[i].length;
+      }
+      var last=nodes[nodes.length-1]; return [last, last.length];
+    }
+    function build(k){
+      var r=document.createRange(); r.setStart(b,0);
+      var p=pos(k); r.setEnd(p[0], p[1]);
+      var c=b.cloneNode(false); c.appendChild(r.cloneContents()); return c;
+    }
+    function fits(k){
+      var c=build(k); mpc.appendChild(c); var ok=!overflowing(mpc); mpc.removeChild(c); return ok;
+    }
+    if(!fits(1)) return {head:null, tail:b};
+    var lo=1, hi=total;
+    while(lo<hi){ var mid=Math.ceil((lo+hi)/2); if(fits(mid)) lo=mid; else hi=mid-1; }
+    var k=lo;
+    if(k<total){
+      var txt=b.textContent, j=k;
+      while(j>0 && !/\s/.test(txt.charAt(j-1))) j--;
+      if(j>0) k=j;
+    }
+    if(k>=total) return {head:build(total), tail:null};
+    var head=build(k);
+    var tail=b.cloneNode(false);
+    var r2=document.createRange(); var p2=pos(k);
+    r2.setStart(p2[0], p2[1]); r2.setEnd(b, b.childNodes.length);
+    tail.appendChild(r2.cloneContents());
+    return {head:head, tail:tail};
+  }
+
+  // Split a long list between items so it can continue on the next page.
+  function splitList(b){
+    var kids=Array.prototype.slice.call(b.children);
+    var head=b.cloneNode(false), count=0;
+    for(var i=0;i<kids.length;i++){
+      head.appendChild(kids[i].cloneNode(true));
+      mpc.appendChild(head);
+      var over=overflowing(mpc);
+      mpc.removeChild(head);
+      if(over){ head.removeChild(head.lastChild); break; }
+      count++;
+    }
+    if(count===0) return {head:null, tail:b};
+    if(count>=kids.length) return {head:head, tail:null};
+    var tail=b.cloneNode(false);
+    if(b.tagName==='OL'){ tail.setAttribute('start', (parseInt(b.getAttribute('start')||'1',10)+count)); }
+    for(var j=count;j<kids.length;j++) tail.appendChild(kids[j].cloneNode(true));
+    return {head:head, tail:tail};
+  }
+
+  function paginate(){
+    mpc.innerHTML='';
+    var queue=Array.prototype.map.call(src.children, function(n){ return n.cloneNode(true); });
+    var out=[];
+    function flush(){ out.push(mpc.innerHTML); mpc.innerHTML=''; }
+    while(queue.length){
+      var b=queue.shift();
+      mpc.appendChild(b);
+      if(!overflowing(mpc)) continue;
+      mpc.removeChild(b);
+      if(b.tagName==='P'){
+        var s=splitFit(b);
+        if(s.head){
+          mpc.appendChild(s.head); flush();
+          if(s.tail) queue.unshift(s.tail);
+          continue;
+        }
+      }
+      if(mpc.children.length){ flush(); queue.unshift(b); continue; }
+      if(b.tagName==='OL'||b.tagName==='UL'){
+        var sl=splitList(b);
+        if(sl.head){
+          mpc.appendChild(sl.head); flush();
+          if(sl.tail) queue.unshift(sl.tail);
+          continue;
+        }
+      }
+      mpc.appendChild(b); flush(); // block larger than a whole page: keep it
+    }
+    if(mpc.children.length) flush();
+    return out;
+  }
+
+  function fill(face, i){
+    face.querySelector('.pc').innerHTML=pages[i];
+    face.querySelector('.folio').textContent=(i+1)+' / '+pages.length;
+  }
+  function render(){
+    fill(under, idx);
+    document.getElementById('pos').textContent=(idx+1)+' / '+pages.length;
+    document.getElementById('prev').disabled=idx===0;
+    document.getElementById('next').disabled=idx>=pages.length-1;
+  }
+
+  function turn(dir){
+    if(busy) return;
+    var to=idx+dir;
+    if(to<0||to>=pages.length) return;
+    busy=true;
+    if(dir>0){
+      fill(front, idx); fill(back, to); fill(under, to);
+    } else {
+      fill(front, to); fill(back, to);
+    }
+    leaf.hidden=false;
+    var from=dir>0?0:-180, end=dir>0?-180:0;
+    var anim=leaf.animate(
+      [{transform:'rotateY('+from+'deg)'},{transform:'rotateY('+end+'deg)'}],
+      {duration:700, easing:'cubic-bezier(.45,.05,.25,1)', fill:'forwards'});
+    anim.onfinish=function(){
+      idx=to; leaf.hidden=true; anim.cancel(); render(); busy=false;
+    };
+  }
+
+  function repaginate(keepIdx){
+    imagesReady().then(function(){ doRepaginate(keepIdx); });
+  }
+  function doRepaginate(keepIdx){
+    var start=0;
+    for(var i=0;i<keepIdx && i<pages.length;i++) start+=textLen(pages[i]);
+    size();
+    pages=paginate();
+    var acc=0, target=0;
+    for(target=0;target<pages.length-1;target++){
+      if(acc+textLen(pages[target])>start) break;
+      acc+=textLen(pages[target]);
+    }
+    idx=Math.min(target, pages.length-1);
+    render();
+  }
+
+  var t=null;
+  window.addEventListener('resize', function(){
+    clearTimeout(t);
+    t=setTimeout(function(){ repaginate(idx); }, 200);
+  });
+  document.getElementById('prev').addEventListener('click', function(){ turn(-1); });
+  document.getElementById('next').addEventListener('click', function(){ turn(1); });
+  document.addEventListener('keydown', function(e){
+    if(e.key==='ArrowRight'||e.key===' ') turn(1);
+    if(e.key==='ArrowLeft') turn(-1);
+  });
+  stage.addEventListener('click', function(e){
+    var r=stage.getBoundingClientRect();
+    if(e.clientX > r.left + r.width*0.5) turn(1); else turn(-1);
+  });
+  var sx=null;
+  stage.addEventListener('touchstart', function(e){ sx=e.touches[0].clientX; }, {passive:true});
+  stage.addEventListener('touchend', function(e){
+    if(sx===null) return;
+    var dx=e.changedTouches[0].clientX-sx; sx=null;
+    if(Math.abs(dx)>40) turn(dx<0?1:-1);
+  });
+
+  function imagesReady(){
+    var imgs=Array.prototype.slice.call(src.querySelectorAll('img'));
+    return Promise.all(imgs.map(function(im){
+      if(im.complete && im.naturalHeight>0) return Promise.resolve();
+      return new Promise(function(res){ im.onload=res; im.onerror=res; });
+    }));
+  }
+  function init(){
+    size();
+    imagesReady().then(function(){
+      return document.fonts ? document.fonts.ready : null;
+    }).then(function(){
+      pages=paginate();
+      idx=0;
+      render();
+    });
+  }
+  var themeBtns=document.querySelectorAll('.themes button');
+  try{var saved=localStorage.getItem('reading-theme'); if(saved) document.body.className=saved;}catch(e){}
+  themeBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.body.className=btn.dataset.theme;
+      try{localStorage.setItem('reading-theme',btn.dataset.theme);}catch(e){}
+    });
+  });
+  init();
+  window.__reader={pages:function(){return pages.length;}, idx:function(){return idx;}, turn:turn, go:function(i){ idx=i; render(); }};
+})();
+</script>
 </body>
 </html>
