@@ -8,6 +8,24 @@
 </head>
 <body>
 <header><a href="../index.html">&larr; Ilmu Tauhid</a></header>
+<nav class="themes" aria-label="Reading theme">
+<button type="button" data-theme="">Paper</button>
+<button type="button" data-theme="sepia">Sepia</button>
+<button type="button" data-theme="night">Night</button>
+</nav>
+<script>
+(function(){
+  var b=document.body, saved=null;
+  try{saved=localStorage.getItem("reading-theme");}catch(e){}
+  if(saved){b.className=saved;}
+  document.querySelectorAll(".themes button").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      b.className=btn.dataset.theme;
+      try{localStorage.setItem("reading-theme",btn.dataset.theme);}catch(e){}
+    });
+  });
+})();
+</script>
 <main class="lesson">
 <h1 id="materi-5---memahami-rejeki-ajal-jodoh-dan-takdir.">Materi 5 - Memahami Rejeki, Ajal, Jodoh, dan Takdir.</h1>
 <figure>
