@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: Ilmu Tauhid.
+  structure:
+    - type: space
+      key: space-1
+      title: Ilmu Tauhid.
+      path: kajian-tauhid-online.
+      default: true
+      content:
+        directory: ./kajian-tauhid-online.
