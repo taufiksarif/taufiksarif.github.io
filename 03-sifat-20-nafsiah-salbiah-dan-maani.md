@@ -480,7 +480,7 @@ Dan beginilah gambaran kondisi Hati seseorang saat dalam Puncak Ambisi, dan Punc
 
 
 
-<figure><img src=".gitbook/assets/Materi 3 - irodat qudrot.png" alt=""><figcaption><p>73 kemungkinan takdir.</p></figcaption></figure>
+<figure><img src="/images/03-irodat-qudrot.png" alt=""><figcaption><p>73 kemungkinan takdir.</p></figcaption></figure>
 
 Gambar di atas menjelaskan saat seseorang melakukan suatu perkara dalam keadaan Puncak ambisi, maka dia akan menemukan 36 Kemungkinan dalam perjalanan takdir nya.
 
