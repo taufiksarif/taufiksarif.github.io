@@ -2,7 +2,7 @@
 description: Memahami lebih jauh apa itu Iman Islam dan Ihsan.
 ---
 
-# Materi 1 - Iman Islam dan Ihsan
+# 01 - Iman Islam dan Ihsan
 
 Segala puji kita panjatkan kehadirat Allah subhanahu wa ta’ala. Berkat Rahman dan Rahim Nya, yang telah menurunkan ilmu dengan segenap inkisyaf nya melalui para nabi, para rasul, para wali, para guru, mursyid. Sehingga, kita semua berkesempatan untuk mempelajari, memahami, dan mengamalkan ilmu tauhid sebagai penuntun dalam menjalani kehidupan ini, dengan mengharap ridho Allah menuju jalan keselamatan.
 
