@@ -76,7 +76,7 @@ Saya berikan gambaran ilustrasi tentang 7 ruangan hati yang Allah ciptakan untuk
 
 
 
-<figure><img src=".gitbook/assets/Materi 4 - Manawiah.png" alt=""><figcaption><p>7 Ruangan hati.</p></figcaption></figure>
+<figure><img src="/images/04-manawiah.png" alt=""><figcaption><p>7 Ruangan hati.</p></figcaption></figure>
 
 Sebelum usia kandungan 4 bulan hidup jabang bayi masih tergantung kepada hidup ibu nya,baik detak jantung nya, aliran darah nya, pertumbuhan, dan sebagai nya. maka, jika sebelum memasuki usia 4 bulan, lalu ibu nya meninggal jabang bayi pun ikut meninggal.
 
