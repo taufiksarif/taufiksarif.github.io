@@ -4,7 +4,7 @@ description: Belajar menelaah 14 penyakit hati dalam diri manusia.
 
 # 14 Penyakit Hati.
 
-<figure><img src=".gitbook/assets/Aslih-Qalbi.png" alt=""><figcaption><p>Allahuma Aslih Qalbi.</p></figcaption></figure>
+<figure><img src="/images/aslih-qalbi.png" alt=""><figcaption><p>Allahuma Aslih Qalbi.</p></figcaption></figure>
 
 Pada pembahasan sebelum nya kita telah mengurai apa itu [Iman, Islam dan Ihsan](https://github.com/taufiksarif/pdf/raw/main/Materi%201%20-%20kajian-tauhid-Iman-Islam-Ihsan.pdf), yang mana pesan dari pembahasan tersebut mangurai tentang hubungan antara Manusia dengan Tuhan nya yang menjadi ukuran keimanan dalam kehidupan sehari hari nya. lalu hubungan manusia dengan Rasul nya yang menjadi ukuran seberapa baik orang tersebut menjalan kan syariat islam dalam kehidupan beribadah nya. dan kemudian hubungan manusia dengan sesama nya yang menjadi ukuran seberapa baik orang tersebut membenahi diri menjadi seorang Ihsan.
 
