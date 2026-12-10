@@ -98,7 +98,7 @@ saya ilustrasikan hati manusia itu di jika ibaratkan seperti ini gambaran nya, u
 
 
 
-<figure><img src=".gitbook/assets/Materi 2 - Pertaubatan.png" alt=""><figcaption><p>7 Lapisan Hati</p></figcaption></figure>
+<figure><img src="/images/02-pertaubatan.png" alt=""><figcaption><p>7 Lapisan Hati</p></figcaption></figure>
 
 Hati kita itu hanya satu, namun ada 7 lapisan hijab di dalam nya yang mana tiap tiap hijabnya hanya bisa di buka oleh Ilmu Tauhid.
 
