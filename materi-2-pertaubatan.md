@@ -38,7 +38,7 @@ kita bergantung hanya kepada Allah, atau mengikuti hawa nafsu.
 
 Semoga dengan ikhtiar kita semua mengurai kembali ilmu Tauhid ini, bisa mengantarkan kita pada lulus nya menjalani ujian hidup di Dunia ini, hingga selamat nya kita ketika kembali berpulang ke hadapan Allah.
 
-Setelah kita mehahami apa itu \[url=https://kask.us/iNWD2]Iman Islam dan Ihsan\[/url] yang selanjut nya kita meyakini keberadaan Allah dengan memahami dan \[url=https://kask.us/iNVbm]Mengenal sifat 20 Allah\[/url] dan selanjut nya kita akan mulai memperjalankan akal untuk mulai mengenal dan membenahi Akar (hati) dalam diri kita masing masing.
+Setelah kita mehahami apa itu Iman Islam dan Ihsan, yang selanjut nya kita meyakini keberadaan Allah dengan memahami dan Mengenal sifat 20 Allah, maka selanjut nya kita akan mulai memperjalankan akal untuk mulai mengenal dan membenahi Akar (hati) dalam diri kita masing masing.
 
 Ada hal yang harus kita pahami dahulu di sini, yaitu kunci dalam Ilmu tauhid adalah “La ilaha illallah”. karena sejatinya semenjak zaman nabi Adam sampai dengan nabi Muhammad SAW, hingga hari ini ilmu tauhid tidak ada yang berubah, yaitu memahami apa itu ‘La ilaha illallah”. Karena seluruh ajaran yang dibawa oleh para nabi dari umat manapun esensinya tetaplah sama yaitu mengajarkan “La Ilaha illalah”.
 
