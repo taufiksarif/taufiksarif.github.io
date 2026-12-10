@@ -4,7 +4,7 @@ description: >-
   keberadaan Nya.
 ---
 
-# Materi 3 - Sifat 20 - Nafsiah, Salbiah, dan Ma'ani
+# 03 - Sifat 20 - Nafsiah, Salbiah, dan Ma'ani
 
 Dalam ajaran Tauhid, ada hal yang paling mendasar untuk belajar mengenal Allah yang secara umum di sebut sifat 20, yang akan menjadi koridor akal dalam memahami sifat antara Allah dan makhluk ciptaan nya.
 
