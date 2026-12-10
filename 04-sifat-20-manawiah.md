@@ -2,7 +2,7 @@
 description: Mengenal Fase kehidupan manusia sebagai makhluk ciptaan Allah.
 ---
 
-# Materi 4 - Sifat 20 - Ma'nawiah
+# 04 - Sifat 20 - Ma'nawiah
 
 Setelah kita mengenal apa itu iman islam dan ihsan, lalu kita belajar membuka hijab hijab hati dan membersihkan setiap lapisan nya, yang kemudian kita belajar mengenal Allah dengan sifat 20 nafsiah, salbiah dan Ma’ani maka dalam pembahasan kali ini kita akan mempelajari sifat Ma’nawiah yang menjadi bukti adanya sifat Ma’ani dalam diri kita sebagai ciptaan nya.
 
