@@ -66,6 +66,22 @@ READER_TEMPLATE = (Path(__file__).resolve().parent / "reader_template.html").rea
 summary = (repo / "SUMMARY.md").read_text(encoding="utf-8")
 entries = re.findall(r"\* \[(.+?)\]\((.+?\.md)\)", summary)
 
+# Any other root-level lesson file is added automatically, after the listed
+# ones, in file name order. Its title is its first "# " heading.
+def first_heading(text):
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, count=1, flags=re.S)
+    m = re.search(r"^# (.+)$", text, flags=re.M)
+    return m.group(1).strip() if m else None
+
+listed = {md for _, md in entries}
+extra = sorted(
+    p.name for p in repo.glob("*.md")
+    if p.name not in listed and p.name not in ("README.md", "SUMMARY.md")
+)
+for name in extra:
+    text = (repo / name).read_text(encoding="utf-8")
+    entries.append((first_heading(text) or name[:-3].strip("."), name))
+
 pages = []
 for title, md_name in entries:
     md_path = repo / md_name
