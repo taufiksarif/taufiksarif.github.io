@@ -2,7 +2,7 @@
 description: Membuka hijab hati, mengenal ruh dan hawa nafsu nya.
 ---
 
-# Materi 2 - Pertaubatan
+# 02 - Pertaubatan
 
 Rasulullah Shallallahu ‘alaihi wa sallam bersabda,
 
