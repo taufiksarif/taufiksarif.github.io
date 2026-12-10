@@ -4,7 +4,7 @@ description: Pondasi sebuah keimanan.
 
 # Rukun Iman.
 
-<figure><img src=".gitbook/assets/rukun-iman.jpg" alt="Rukun Iman."><figcaption><p>Rukun Iman.</p></figcaption></figure>
+<figure><img src="/images/rukun-iman.jpg" alt="Rukun Iman."><figcaption><p>Rukun Iman.</p></figcaption></figure>
 
 Dalam pembahasan sebelum nya kita telah membahas apa itu Iman, Islam dan Ihsan. Maka dalam pembahasan kali ini kita akan membahas lebih dalam lagi tentang apa yang menjadi pondasi dasar yang menjadi ciri ciri seseorang itu berpegang teguh pada keimanan nya.
 
