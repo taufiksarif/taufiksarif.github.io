@@ -68,7 +68,7 @@ Dalam ayat tersebut, Allah mengumpamakan sebuah kalimat yang baik. Dan kalimat t
 
 
 
-<figure><img src=".gitbook/assets/Pohon-kaskus.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="/images/01-pohon-tauhid.png" alt=""><figcaption></figcaption></figure>
 
 1\) Akar nya menghujam kuat di dalam tanah
 
