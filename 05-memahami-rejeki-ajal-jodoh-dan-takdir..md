@@ -2,9 +2,9 @@
 description: Memahami ujian 4 perkara.
 ---
 
-# Materi 5 - Memahami Rejeki, Ajal, Jodoh, dan Takdir.
+# 05 - Memahami Rejeki, Ajal, Jodoh, dan Takdir.
 
-<figure><img src=".gitbook/assets/Lainsyakartum.jpg" alt=""><figcaption><p>Ayat tentang bersyukur.</p></figcaption></figure>
+<figure><img src="/images/Lainsyakartum.jpg" alt=""><figcaption><p>Ayat tentang bersyukur.</p></figcaption></figure>
 
 Pada pembahasan sebelum nya kita telah mengurai apa itu iman, islam dan ihsan, lalu mengurai apa yang menjadi hijab hijab hati dan membersihkan nya dengan jalan pertaubatan, lalu kita belajar mengenal Allah dengan pembahasan mengenai sifat sifat nya yaitu Nafsiah, Salbiah, Ma’ani, dan Ma’nawiah hingga kita mulai memahami dan mengenal diri sebagai makhluk ciptaan Nya, yang mana dalam setiap penciptaan makhluk nya Allah pasti menjamin, mencukupi, serta mangatur Rejeki, Ajal, Jodoh, dan Takdir nya.
 
