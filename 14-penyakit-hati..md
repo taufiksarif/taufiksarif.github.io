@@ -6,7 +6,7 @@ description: Belajar menelaah 14 penyakit hati dalam diri manusia.
 
 <figure><img src=".gitbook/assets/Aslih-Qalbi.png" alt=""><figcaption><p>Allahuma Aslih Qalbi.</p></figcaption></figure>
 
-Pada pembahasan sebelum nya kita telah mengurai apa itu [Iman, Islam dan Ihsan](https://taufiksarif.files.wordpress.com/2023/01/materi-1-kajian-tauhid-iman-islam-ihsan.pdf), yang mana pesan dari pembahasan tersebut mangurai tentang hubungan antara Manusia dengan Tuhan nya yang menjadi ukuran keimanan dalam kehidupan sehari hari nya. lalu hubungan manusia dengan Rasul nya yang menjadi ukuran seberapa baik orang tersebut menjalan kan syariat islam dalam kehidupan beribadah nya. dan kemudian hubungan manusia dengan sesama nya yang menjadi ukuran seberapa baik orang tersebut membenahi diri menjadi seorang Ihsan.
+Pada pembahasan sebelum nya kita telah mengurai apa itu [Iman, Islam dan Ihsan](https://github.com/taufiksarif/pdf/raw/main/Materi%201%20-%20kajian-tauhid-Iman-Islam-Ihsan.pdf), yang mana pesan dari pembahasan tersebut mangurai tentang hubungan antara Manusia dengan Tuhan nya yang menjadi ukuran keimanan dalam kehidupan sehari hari nya. lalu hubungan manusia dengan Rasul nya yang menjadi ukuran seberapa baik orang tersebut menjalan kan syariat islam dalam kehidupan beribadah nya. dan kemudian hubungan manusia dengan sesama nya yang menjadi ukuran seberapa baik orang tersebut membenahi diri menjadi seorang Ihsan.
 
 Semoga dengan pembahasan tersebut, kita mulai bisa membenahi hati kita sehingga dalam setiap ikhtiar dalam segala aktifitas sehari hari, kita mulai meniat kan sebagai bentuk ketaatan kepada Allah dan mencari amal dan pahala dalam setiap aktifitas nya untuk bekal di akhirat nanti.
 
@@ -174,7 +174,7 @@ berteman dengan si B, yang dia ingat adalah kebodohan nya.\
 berteman dengan si C, yang dia ingat adalah sikap cerewet nya.
 
 dan seterus nya, selalu yang dia simpan dalam hati nya terhadap orang lain adalah hal hal tersebut karena orang yang sombong pasti ghibah.\
-ikhtiar untuk menghilangkan sifat sombong dan ghibah ini adalah kita harus sering bertafakur untuk lebih mengenal Allah dengan memahami [sifat wajib 20.](https://taufiksarif.files.wordpress.com/2023/01/materi-3-sifat-20-nafsiah-salbiah-mani.pdf)
+ikhtiar untuk menghilangkan sifat sombong dan ghibah ini adalah kita harus sering bertafakur untuk lebih mengenal Allah dengan memahami [sifat wajib 20.](https://github.com/taufiksarif/pdf/raw/main/Materi%203%20-%20Sifat%2020%20Nafsiah-salbiah-mani.pdf)
 
 Semakin kita mengenal Allah, kita akan semakin sadar bahwa tak ada satu hal pun yang bisa kita sombongkan. dengan hilang nya penyakit sombong tersebut maka hilang pula penyakit ghibah nya.
 
