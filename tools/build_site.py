@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Build a static GitHub Pages site into docs/ from the GitBook markdown at the repo root.
 
-Reads only the root-level markdown files and assets/; leaves all other source files untouched.
+Reads root-level markdown and assets from assets/ or GitBook's .gitbook/assets/ folder.
 Usage: python3 tools/build_site.py [REPO_DIR]  (defaults to the repo root above tools/)
 """
 import html
+import hashlib
 import re
 import shutil
 import subprocess
@@ -53,13 +54,37 @@ def slug(name: str) -> str:
     return f"{base}.{ext.lower()}" if dot else base
 
 
-# Copy assets with web-safe names and remember the mapping.
+# Copy assets with web-safe names and remember their source paths.
 asset_map = {}
-for f in sorted(assets_in.iterdir()):
-    if f.is_file():
+asset_hashes = {}
+asset_sources = (
+    ("assets", assets_in),
+    (".gitbook/assets", repo / ".gitbook" / "assets"),
+)
+for source_prefix, source_dir in asset_sources:
+    if not source_dir.is_dir():
+        continue
+    for f in sorted(source_dir.iterdir()):
+        if not f.is_file():
+            continue
+        source_key = f"{source_prefix}/{f.name}"
+        digest = hashlib.sha256(f.read_bytes()).hexdigest()
         new = slug(f.name)
+        if new in asset_hashes:
+            if asset_hashes[new] == digest:
+                asset_map[source_key] = new
+                continue
+            new = slug(f"gitbook-{f.name}")
+            if new in asset_hashes and asset_hashes[new] != digest:
+                new = slug(f"gitbook-{digest[:8]}-{f.name}")
         shutil.copy2(f, assets_out / new)
-        asset_map[f.name] = new
+        asset_hashes[new] = digest
+        asset_map[source_key] = new
+
+pdf_assets = {}
+for source_path, new in sorted(asset_map.items()):
+    if new.endswith(".pdf"):
+        pdf_assets.setdefault(new, Path(source_path).name)
 
 READER_TEMPLATE = (Path(__file__).resolve().parent / "reader_template.html").read_text(encoding="utf-8")
 
@@ -98,10 +123,18 @@ for title, md_name in entries:
     # Point local image and PDF links at the copied assets in docs/.
     def fix_asset_reference(m):
         attribute = m.group(1)
-        filename = unquote(m.group(2))
-        return f'{attribute}="../assets/{asset_map[filename]}"'
+        source_path = unquote(m.group(2))
+        if source_path.startswith("./"):
+            source_path = source_path[2:]
+        if source_path.startswith("/"):
+            source_path = source_path[1:]
+        return f'{attribute}="../assets/{asset_map[source_path]}"'
 
-    body = re.sub(r'\b(src|href)="(?:\./|/)?assets/([^"]+)"', fix_asset_reference, body)
+    body = re.sub(
+        r'\b(src|href)="((?:\./|/)?(?:assets|\.gitbook/assets)/[^"]+)"',
+        fix_asset_reference,
+        body,
+    )
 
     out_name = slug(md_name[: -len(".md")].strip(".")) + ".html"
     pages.append((title, out_name, md_name))
@@ -133,7 +166,7 @@ index = f"""<!doctype html>
 </ol>
 <h2>Download PDF</h2>
 <ul>
-{chr(10).join(f'<li><a href="assets/{new}">{html.escape(old)}</a></li>' for old, new in sorted(asset_map.items()) if new.endswith(".pdf"))}
+{chr(10).join(f'<li><a href="assets/{new}">{html.escape(old)}</a></li>' for new, old in sorted(pdf_assets.items()))}
 </ul>
 </main>
 </body>

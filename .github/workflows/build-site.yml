@@ -6,6 +6,7 @@ on:
     paths:
       - "**.md"
       - "assets/**"
+      - ".gitbook/assets/**"
       - "tools/**"
       - ".github/workflows/build-site.yml"
   workflow_dispatch:
