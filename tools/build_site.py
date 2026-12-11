@@ -15,7 +15,7 @@ repo = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().paren
 docs = repo / "docs"
 assets_out = docs / "assets"
 lessons_out = docs / "lessons"
-assets_in = repo / ".gitbook" / "assets"
+assets_in = repo / "assets"
 
 # Rebuild docs/ from scratch so it only ever holds generated output.
 if docs.exists():
