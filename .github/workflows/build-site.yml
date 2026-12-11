@@ -5,7 +5,8 @@ on:
     branches: [main]
     paths:
       - "**.md"
-      - ".gitbook/assets/**"
+      - "/images/**"
+      - "/pdf/**"
       - "tools/**"
       - ".github/workflows/build-site.yml"
   workflow_dispatch:
