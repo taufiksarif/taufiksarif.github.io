@@ -480,7 +480,7 @@ Dan beginilah gambaran kondisi Hati seseorang saat dalam Puncak Ambisi, dan Punc
 
 
 
-<figure><img src="/images/03-irodat-qudrot.png" alt=""><figcaption><p>73 kemungkinan takdir.</p></figcaption></figure>
+<figure><img src="/assets/03-irodat-qudrot.png" alt=""><figcaption><p>73 kemungkinan takdir.</p></figcaption></figure>
 
 Gambar di atas menjelaskan saat seseorang melakukan suatu perkara dalam keadaan Puncak ambisi, maka dia akan menemukan 36 Kemungkinan dalam perjalanan takdir nya.
 
@@ -646,4 +646,4 @@ secara keseluruhan sudah ada 13 dari sifat 20 yang saya uraikan di sini.
 
 Dan untuk pembahasan dalam 7 Sifat Ma’nawiah, insha Allah saya akan tuliskan dalam uraian yang terpisah, karena dalam pembahasan sifat ma’nawiah akan mengurai fase fase kehidupan Manusia / makhluk sebagai bukti Penciptaan nya.
 
-Jika anda memerlukan file PDF materi ini, silahkan [Download Disini.](https://github.com/taufiksarif/pdf/raw/main/Materi%203%20-%20Sifat%2020%20Nafsiah-salbiah-mani.pdf)
+Jika anda memerlukan file PDF materi ini, silahkan [Download Disini.](/assets/03-Sifat-20-Nafsiah-salbiah-mani.pdf)

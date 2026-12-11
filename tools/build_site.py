@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build a static GitHub Pages site into docs/ from the GitBook markdown at the repo root.
 
-Reads only the root-level markdown files and .gitbook/assets; leaves all GitBook files untouched.
+Reads only the root-level markdown files and assets/; leaves all other source files untouched.
 Usage: python3 tools/build_site.py [REPO_DIR]  (defaults to the repo root above tools/)
 """
 import html
@@ -10,12 +10,13 @@ import shutil
 import subprocess
 import sys
 from pathlib import Path
+from urllib.parse import unquote
 
 repo = Path(sys.argv[1] if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent).resolve()
 docs = repo / "docs"
 assets_out = docs / "assets"
 lessons_out = docs / "lessons"
-assets_in = repo / ".gitbook" / "assets"
+assets_in = repo / "assets"
 
 # Rebuild docs/ from scratch so it only ever holds generated output.
 if docs.exists():
@@ -82,6 +83,14 @@ for name in extra:
     text = (repo / name).read_text(encoding="utf-8")
     entries.append((first_heading(text) or name[:-3].strip("."), name))
 
+output_names = {
+    "01-iman-islam-dan-ihsan.md": "materi-1-iman-islam-dan-ihsan.html",
+    "02-pertaubatan.md": "materi-2-pertaubatan.html",
+    "03-sifat-20-nafsiah-salbiah-dan-maani.md": "materi-3-sifat-20-nafsiah-salbiah-dan-maani.html",
+    "04-sifat-20-manawiah.md": "materi-4-sifat-20-manawiah.html",
+    "05-memahami-rejeki-ajal-jodoh-dan-takdir..md": "materi-5-memahami-rejeki-ajal-jodoh-dan-takdir.html",
+}
+
 pages = []
 for title, md_name in entries:
     md_path = repo / md_name
@@ -89,20 +98,20 @@ for title, md_name in entries:
     # Strip YAML front matter.
     text = re.sub(r"\A---\n.*?\n---\n", "", text, count=1, flags=re.S)
 
-    # Point image references at the copied assets.
-    def fix_img(m):
-        original = m.group(1)
-        filename = original.split("/", 2)[2]  # strip ".gitbook/assets/"
-        return f'src="../assets/{asset_map[filename]}"'
-
-    text = re.sub(r'src="(\.gitbook/assets/[^"]+)"', fix_img, text)
-
     body = subprocess.run(
         ["pandoc", "-f", "markdown", "-t", "html5", "--wrap=none"],
-        input=text, capture_output=True, text=True, check=True,
+        input=text, capture_output=True, text=True, encoding="utf-8", check=True,
     ).stdout
 
-    out_name = slug(md_name[: -len(".md")].strip(".")) + ".html"
+    # Point local image and PDF links at the copied assets in docs/.
+    def fix_asset_reference(m):
+        attribute = m.group(1)
+        filename = unquote(m.group(2))
+        return f'{attribute}="../assets/{asset_map[filename]}"'
+
+    body = re.sub(r'\b(src|href)="/assets/([^"]+)"', fix_asset_reference, body)
+
+    out_name = output_names.get(md_name, slug(md_name[: -len(".md")].strip(".")) + ".html")
     pages.append((title, out_name, md_name))
 
     reader = READER_TEMPLATE.replace("__TITLE__", html.escape(title)).replace("__HOME__", "../index.html").replace("__BODY__", body)

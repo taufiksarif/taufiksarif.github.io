@@ -68,7 +68,7 @@ Dalam ayat tersebut, Allah mengumpamakan sebuah kalimat yang baik. Dan kalimat t
 
 
 
-<figure><img src="/images/01-pohon-tauhid.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="/assets/01-pohon-tauhid.png" alt=""><figcaption></figcaption></figure>
 
 1\) Akar nya menghujam kuat di dalam tanah
 
@@ -628,4 +628,4 @@ Sampai di sini dulu, apa yang bisa saya tuliskan untuk anda. Terima kasih telah 
 
 Aamiin yaa rabbal ’aalamiin.
 
-Jika anda membutuhkan file PDF materi ini, silahkan [Download Disini.](https://github.com/taufiksarif/pdf/raw/main/Materi%201%20-%20kajian-tauhid-Iman-Islam-Ihsan.pdf)
+Jika anda membutuhkan file PDF materi ini, silahkan [Download Disini.](/assets/01-kajian-tauhid-Iman-Islam-Ihsan.pdf)

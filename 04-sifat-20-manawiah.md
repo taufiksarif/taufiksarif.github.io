@@ -76,7 +76,7 @@ Saya berikan gambaran ilustrasi tentang 7 ruangan hati yang Allah ciptakan untuk
 
 
 
-<figure><img src="/images/04-manawiah.png" alt=""><figcaption><p>7 Ruangan hati.</p></figcaption></figure>
+<figure><img src="/assets/04-manawiah.png" alt=""><figcaption><p>7 Ruangan hati.</p></figcaption></figure>
 
 Sebelum usia kandungan 4 bulan hidup jabang bayi masih tergantung kepada hidup ibu nya,baik detak jantung nya, aliran darah nya, pertumbuhan, dan sebagai nya. maka, jika sebelum memasuki usia 4 bulan, lalu ibu nya meninggal jabang bayi pun ikut meninggal.
 
@@ -452,4 +452,4 @@ nah setelah seluruh uraian dalam tulisan ini maka kesimpulan nya Allah itu ada k
 
 namun di sini, saya memiliki kewajiban menerangkan yang jika di urai oleh ilmu tauhid, kurang lebih seperti ini lah fase fase kehidupan manusia itu penjelasan nya.
 
-Jika anda memerlukan file PDF materi ini, silahkan [Download Disini.](https://github.com/taufiksarif/pdf/raw/main/Materi%204%20-%20Sifat%2020%20Manawiah.pdf)
+Jika anda memerlukan file PDF materi ini, silahkan [Download Disini.](/assets/04-Sifat-20-Manawiah.pdf)
