@@ -4,9 +4,9 @@ description: Belajar menelaah 14 penyakit hati dalam diri manusia.
 
 # 14 Penyakit Hati.
 
-<figure><img src="/assets/aslih-qalbi.png" alt=""><figcaption><p>Allahuma Aslih Qalbi.</p></figcaption></figure>
+<figure><img src="assets/aslih-qalbi.png" alt=""><figcaption><p>Allahuma Aslih Qalbi.</p></figcaption></figure>
 
-Pada pembahasan sebelum nya kita telah mengurai apa itu [Iman, Islam dan Ihsan](/assets/01-kajian-tauhid-Iman-Islam-Ihsan.pdf), yang mana pesan dari pembahasan tersebut mangurai tentang hubungan antara Manusia dengan Tuhan nya yang menjadi ukuran keimanan dalam kehidupan sehari hari nya. lalu hubungan manusia dengan Rasul nya yang menjadi ukuran seberapa baik orang tersebut menjalan kan syariat islam dalam kehidupan beribadah nya. dan kemudian hubungan manusia dengan sesama nya yang menjadi ukuran seberapa baik orang tersebut membenahi diri menjadi seorang Ihsan.
+Pada pembahasan sebelum nya kita telah mengurai apa itu [Iman, Islam dan Ihsan](assets/01-kajian-tauhid-Iman-Islam-Ihsan.pdf), yang mana pesan dari pembahasan tersebut mangurai tentang hubungan antara Manusia dengan Tuhan nya yang menjadi ukuran keimanan dalam kehidupan sehari hari nya. lalu hubungan manusia dengan Rasul nya yang menjadi ukuran seberapa baik orang tersebut menjalan kan syariat islam dalam kehidupan beribadah nya. dan kemudian hubungan manusia dengan sesama nya yang menjadi ukuran seberapa baik orang tersebut membenahi diri menjadi seorang Ihsan.
 
 Semoga dengan pembahasan tersebut, kita mulai bisa membenahi hati kita sehingga dalam setiap ikhtiar dalam segala aktifitas sehari hari, kita mulai meniat kan sebagai bentuk ketaatan kepada Allah dan mencari amal dan pahala dalam setiap aktifitas nya untuk bekal di akhirat nanti.
 
@@ -97,7 +97,7 @@ sering kali kita membuat gambaran gambaran hari esok dengan segenap perencanaan 
 
 bukan kah itu sesuatu yang sia sia?
 
-bertafakur lah dengan mendalami [pemahaman tentang rejeki](/assets/05-Rejeki-ajal-jodoh-takdir.pdf) yang pernah di uraikan sebelum nya. bahwa semua makhluk di alam dunia ini, telah memiliki ketetapan rejeki nya masing masing.
+bertafakur lah dengan mendalami [pemahaman tentang rejeki](assets/05-Rejeki-ajal-jodoh-takdir.pdf) yang pernah di uraikan sebelum nya. bahwa semua makhluk di alam dunia ini, telah memiliki ketetapan rejeki nya masing masing.
 
 yang rejeki nya besar tidak akan menjadi kecil, yang rejeki nya kecil tidak akan menjadi besar.
 
@@ -174,7 +174,7 @@ berteman dengan si B, yang dia ingat adalah kebodohan nya.\
 berteman dengan si C, yang dia ingat adalah sikap cerewet nya.
 
 dan seterus nya, selalu yang dia simpan dalam hati nya terhadap orang lain adalah hal hal tersebut karena orang yang sombong pasti ghibah.\
-ikhtiar untuk menghilangkan sifat sombong dan ghibah ini adalah kita harus sering bertafakur untuk lebih mengenal Allah dengan memahami [sifat wajib 20.](/assets/03-Sifat-20-Nafsiah-salbiah-mani.pdf)
+ikhtiar untuk menghilangkan sifat sombong dan ghibah ini adalah kita harus sering bertafakur untuk lebih mengenal Allah dengan memahami [sifat wajib 20.](assets/03-Sifat-20-Nafsiah-salbiah-mani.pdf)
 
 Semakin kita mengenal Allah, kita akan semakin sadar bahwa tak ada satu hal pun yang bisa kita sombongkan. dengan hilang nya penyakit sombong tersebut maka hilang pula penyakit ghibah nya.
 
@@ -272,4 +272,4 @@ Ikhtiar untuk menghilangkan penyakit hati yang berada di nafsu lawamah, cukup me
 
 Selamat bertafakur, terima kasih.
 
-Jika anda memerlukan file PDF dari tulisan ini silahkan [**Download Disini.**](/assets/14-penyakit-hati.pdf)
+Jika anda memerlukan file PDF dari tulisan ini silahkan [**Download Disini.**](assets/14-penyakit-hati.pdf)

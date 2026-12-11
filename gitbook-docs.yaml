@@ -8,4 +8,4 @@ site:
       path: kajian-tauhid-online.
       default: true
       content:
-        directory: ./kajian-tauhid-online.
+        directory: ./

@@ -4,7 +4,7 @@ description: Sebuah nasihat untuk yang akan menikah, atau pun yang sudah menikah
 
 # Nasihat pernikahan.
 
-<figure><img src="/assets/ilustrasi-pernikahan.jpg" alt=""><figcaption><p>Ilustrasi pernikahan.</p></figcaption></figure>
+<figure><img src="assets/ilustrasi-pernikahan.jpg" alt=""><figcaption><p>Ilustrasi pernikahan.</p></figcaption></figure>
 
 Segala puji kita panjatkan kehadirat Allah subhanahu wa ta’ala. Berkat Rahman dan Rahim Nya, yang telah menurunkan ilmu dengan segenap inkisyaf nya melalui para nabi, para rasul, para wali, para guru, mursyid. Sehingga, kita semua berkesempatan untuk mempelajari, memahami, dan mengamalkan ilmu tauhid sebagai penuntun dalam menjalani kehidupan ini, dengan mengharap ridho Allah menuju jalan keselamatan.
 
@@ -134,4 +134,4 @@ Mudah mudahan nasihat ini bisa menjadi bekal, dalam menjalani rumah tangga.
 
 Aamiin yaa rabbal ’aalamiin.
 
-Jika anda emerlukan file PDF dari tulisan ini, silahkan [**Download Disini.**](/assets/Nasihat-Pernikahan.pdf)
+Jika anda emerlukan file PDF dari tulisan ini, silahkan [**Download Disini.**](assets/Nasihat-Pernikahan.pdf)

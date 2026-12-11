@@ -83,14 +83,6 @@ for name in extra:
     text = (repo / name).read_text(encoding="utf-8")
     entries.append((first_heading(text) or name[:-3].strip("."), name))
 
-output_names = {
-    "01-iman-islam-dan-ihsan.md": "materi-1-iman-islam-dan-ihsan.html",
-    "02-pertaubatan.md": "materi-2-pertaubatan.html",
-    "03-sifat-20-nafsiah-salbiah-dan-maani.md": "materi-3-sifat-20-nafsiah-salbiah-dan-maani.html",
-    "04-sifat-20-manawiah.md": "materi-4-sifat-20-manawiah.html",
-    "05-memahami-rejeki-ajal-jodoh-dan-takdir..md": "materi-5-memahami-rejeki-ajal-jodoh-dan-takdir.html",
-}
-
 pages = []
 for title, md_name in entries:
     md_path = repo / md_name
@@ -109,9 +101,9 @@ for title, md_name in entries:
         filename = unquote(m.group(2))
         return f'{attribute}="../assets/{asset_map[filename]}"'
 
-    body = re.sub(r'\b(src|href)="/assets/([^"]+)"', fix_asset_reference, body)
+    body = re.sub(r'\b(src|href)="(?:\./|/)?assets/([^"]+)"', fix_asset_reference, body)
 
-    out_name = output_names.get(md_name, slug(md_name[: -len(".md")].strip(".")) + ".html")
+    out_name = slug(md_name[: -len(".md")].strip(".")) + ".html"
     pages.append((title, out_name, md_name))
 
     reader = READER_TEMPLATE.replace("__TITLE__", html.escape(title)).replace("__HOME__", "../index.html").replace("__BODY__", body)
